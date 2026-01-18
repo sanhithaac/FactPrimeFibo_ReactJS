@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/FactPrimeFibo_ReactJS/static/css/main.86528229.css",
+    "main.js": "/FactPrimeFibo_ReactJS/static/js/main.f61b5457.js",
+    "index.html": "/FactPrimeFibo_ReactJS/index.html",
+    "main.86528229.css.map": "/FactPrimeFibo_ReactJS/static/css/main.86528229.css.map",
+    "main.f61b5457.js.map": "/FactPrimeFibo_ReactJS/static/js/main.f61b5457.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.86528229.css",
+    "static/js/main.f61b5457.js"
+  ]
+}
